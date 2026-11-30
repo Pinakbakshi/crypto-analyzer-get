@@ -93,3 +93,7 @@ See knowledge/SOURCES.md for primary references, knowledge/TREND-LOG.md for evid
 ## Disclaimer
 
 For educational and research use only. Crypto markets are volatile; this API does not provide financial advice or guarantee future results. Backtest any strategy with chronological walk-forward splits and realistic costs before considering real-world use.
+
+## Portfolio context
+
+This repository is the public-facing implementation for the Crypto Analyzer GPT project. It is a backend/API engineering portfolio project; the technical signal is deterministic and heuristic-based. The README's project-status and verification notes take precedence over any broader project description on my GitHub profile.
