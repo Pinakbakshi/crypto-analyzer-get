@@ -1,0 +1,3 @@
+pyspark>=3.5,<4.0
+# Optional when writing Delta Lake outside Databricks:
+delta-spark>=3.1,<4.0
